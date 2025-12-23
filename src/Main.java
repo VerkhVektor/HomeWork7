@@ -48,7 +48,7 @@ void main() {
 
     }
     int totalMinute = minute + minuteOfRest;
-    System.out.println("«Время зарядки составило " + totalMinute +" минут  ");
+    System.out.println("«Время зарядки составило  " + totalMinute +" минут  ");
 
 
 }
